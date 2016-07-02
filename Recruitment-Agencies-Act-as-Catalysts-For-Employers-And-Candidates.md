@@ -1,0 +1,17 @@
+![](http://www.corporate-leaders.com/sitescene/custom/userfiles/image/Article%20images/hr%20strategy.jpg)
+
+Recruitment agencies are the popular mode of hiring an effective talent pool for most companies. It needs to understand the industry trends and the client requirements to find the right candidate for the job. While on the other hand, the potential candidates prefer being hired through successful recruitment agencies in order to kick start their career in the right directions. Hence, recruitment agencies need to have the knowledge and understanding at both ends for serving their clients. The advantages of hiring agencies at the employer end are as follows.
+* The primary benefit of using hiring agency is that it saves time. Recruitment is a tedious and time consuming process. Sorting through the interested applicant profiles takes time and precision. The agency can help the business through this process and produce a record of shortlisted prospective candidates for further screening.
+* These agencies help in broadcasting the job openings to a larger section of people. Often, the job posting to certain portals only restricts the viewing. The hiring agencies make sure that the job posting is highlighted across various platforms for better applications.
+* These agencies have a database of their own wherein there is greater chance of finding worthy people for the job. They also have their network through which they regularly fill in profiles and related information.
+* The recruitment process consists of multiple stages which require expertise to handle. Sorting through applications, short listing candidates, initial screening to understand the candidate personality, interview scheduling and selection, all these stages require professional expertise which these agencies have.
+* In recent times, these agencies also provide their services towards the on boarding of the candidate by providing him with necessary information about the company, work environment, job responsibilities and future growth prospect. It also helps in obligatory paperwork and procedures of the process.
+
+While, the above are the advantages of recruitment firms at the employer end, they are beneficial for the candidates as well.
+
+* The recruitment firms get paid for searching the potential candidates from the company itself. Hence, they do not charge from the candidates. Basically, their service remains free for the applicants.
+* They have an in-depth knowledge about the industry trends and market. When they sort through the profiles, they make sure that the right profile goes to the appropriate industry player. This helps in starting the career as well as building up in the right direction at candidate end.
+* Since they have a wide spread external network and internal tie ups, they make sure that a potential candidate profile lands in the right place within a short span of time. Often it happens that these firms have information about openings that have not been published over any portal. Getting a candidate profile across selection process for such positions is facilitated by them.
+* Providing necessary assistance on resume build up and enhancement as well as important tips on the salary negotiations is provided by them.
+
+All these advantages of the [recruitment agencies](http://www.globalhunt.in/contact-us.html) at the employer and candidate end showcase their abilities for enhancing the hiring process as a whole.
